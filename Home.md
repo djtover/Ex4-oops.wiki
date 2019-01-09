@@ -14,8 +14,12 @@ The main elements in the game are:
 
 In the Automatic Mode the Player gets put in a certain location and after that you run the game and the game will run on its own using a certain algorithm.
 How the algorithm works is from the initial location that Player was put on check who is the closest fruit to the Player.
-If that fruit doesn't have a clear line of sight from the Player (there is at least one block in between the Player and the Fruit), then  build a graph with the starting point being the Player and the destination point being the fruit and take all the corners of the Blocks and build a connected graph. After the connected graph is built,use Dijkstra's Algorithm to figure out how far it is. Dijkstra's Algorithm is an algorithm to find the shortest distance between 2 point no matter how many other Nodes it goes through.
+If that fruit doesn't have a clear line of sight from the Player (there is at least one block in between the Player and the Fruit), then build a graph with the starting point being the Player and the destination point being the fruit and take all the corners of the Blocks and build a connected graph. After the connected graph is built,use Dijkstra's Algorithm to figure out how far it is. 
+
+Dijkstra's Algorithm is an algorithm to find the shortest distance between 2 point no matter how many other Nodes it goes through.
+
 If that distance is still the shortest distance then start going in the path to the first Block it needs to go through to get to that fruit.
+
 This algorithm will run until either the 100 seconds Timer is done or all the fruit are eaten.
   
 
