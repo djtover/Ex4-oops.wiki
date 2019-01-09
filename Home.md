@@ -1,7 +1,7 @@
 # **Project 4 - Pacman Game**
 
 This project is a Pacman game. The point of the game is to eat all the fruit before the time runs out! 
-
+**Game Setup:**
 The main elements in the game are:
 1) Player - The Player is the character that you control and can direct it to where you want it to go.
 2) Pacman - Are other types of Players but you don't have control on them. They are in the game to assist the Player to eat the Fruit before the time runs out. Each Pacman can be eaten also and has a value of 1.
